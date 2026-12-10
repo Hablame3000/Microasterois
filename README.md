@@ -1,0 +1,2 @@
+#***NOVEDADES DEL JUEGO ASTEROIDS***#
+Primero que nada ya me estoy cansando en hacer esto carrático Se planteó los requeridos una estructura coherente y muy organizada de parte a las indicaciones del docente por lo cual se dividió entre el motor de física o física engine las entidades también conocido como objetos del juego Es y se ha ido revaluando a medida del tiempo cómo se puede mejorar el juego por ahora no contamos con animaciones ni sprite y mucho menos música y estamos pendientes si corre es decir a comprobarlo si en una laptop es de provecho el juego
